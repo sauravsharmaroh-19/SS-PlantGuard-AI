@@ -1,0 +1,420 @@
+[
+  {
+    "id": "Apple___Apple_scab",
+    "plant": "Apple",
+    "condition": "Apple scab",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Olive-toned or dark patches with irregular borders.",
+      "care": "Choose resistant varieties; manage fallen leaves and improve canopy airflow.",
+      "source": "https://apps.extension.umn.edu/garden/diagnose/plant/fruit/apple/leavesspots.html"
+    }
+  },
+  {
+    "id": "Apple___Black_rot",
+    "plant": "Apple",
+    "condition": "Black rot",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Circular spots with pale centers and purple edges; fruit or branches may also be affected.",
+      "care": "Inspect fruit and branches; consult an orchard specialist about sanitation.",
+      "source": "https://apps.extension.umn.edu/garden/diagnose/plant/fruit/apple/leavesspots.html"
+    }
+  },
+  {
+    "id": "Apple___Cedar_apple_rust",
+    "plant": "Apple",
+    "condition": "Cedar apple rust",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Yellow-orange spots that may have reddish margins.",
+      "care": "Check nearby junipers and ask an orchard specialist about resistant cultivars.",
+      "source": "https://apps.extension.umn.edu/garden/diagnose/plant/fruit/apple/leavesspots.html"
+    }
+  },
+  {
+    "id": "Apple___healthy",
+    "plant": "Apple",
+    "condition": "Healthy",
+    "healthy": true,
+    "guidance": {
+      "symptoms": "The model associates this class with healthy-looking foliage. A photo cannot rule out hidden disease.",
+      "care": "Monitor new growth, water according to crop needs, and recheck if symptoms appear.",
+      "source": null
+    }
+  },
+  {
+    "id": "Blueberry___healthy",
+    "plant": "Blueberry",
+    "condition": "Healthy",
+    "healthy": true,
+    "guidance": {
+      "symptoms": "The model associates this class with healthy-looking foliage. A photo cannot rule out hidden disease.",
+      "care": "Monitor new growth, water according to crop needs, and recheck if symptoms appear.",
+      "source": null
+    }
+  },
+  {
+    "id": "Cherry_(including_sour)___Powdery_mildew",
+    "plant": "Cherry",
+    "condition": "Powdery mildew",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Whitish powder-like growth on leaves or young shoots.",
+      "care": "Monitor new growth and consult local cherry disease guidance.",
+      "source": "https://ipm.ucanr.edu/agriculture/cherry/powdery-mildew/"
+    }
+  },
+  {
+    "id": "Cherry_(including_sour)___healthy",
+    "plant": "Cherry",
+    "condition": "Healthy",
+    "healthy": true,
+    "guidance": {
+      "symptoms": "The model associates this class with healthy-looking foliage. A photo cannot rule out hidden disease.",
+      "care": "Monitor new growth, water according to crop needs, and recheck if symptoms appear.",
+      "source": null
+    }
+  },
+  {
+    "id": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "plant": "Corn",
+    "condition": "Gray leaf spot (Cercospora)",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Gray or tan rectangular lesions bounded by veins.",
+      "care": "Use resistant hybrids and rotate crops to reduce disease pressure.",
+      "source": "https://extension.umn.edu/agriculture/crop-production/corn/gray-leaf-spot-on-corn"
+    }
+  },
+  {
+    "id": "Corn_(maize)___Common_rust_",
+    "plant": "Corn",
+    "condition": "Common rust",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Raised rusty-brown pustules on the leaf surface.",
+      "care": "Monitor crop development; select resistant hybrids when available.",
+      "source": "https://extension.umn.edu/agriculture/crop-production/corn/common-rust-on-corn"
+    }
+  },
+  {
+    "id": "Corn_(maize)___Northern_Leaf_Blight",
+    "plant": "Corn",
+    "condition": "Northern leaf blight",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Long tan or gray-green lesions with a tapered shape.",
+      "care": "Consider resistant hybrids and crop rotation; consult local crop advice.",
+      "source": "https://extension.umn.edu/agriculture/crop-production/corn/northern-corn-leaf-blight"
+    }
+  },
+  {
+    "id": "Corn_(maize)___healthy",
+    "plant": "Corn",
+    "condition": "Healthy",
+    "healthy": true,
+    "guidance": {
+      "symptoms": "The model associates this class with healthy-looking foliage. A photo cannot rule out hidden disease.",
+      "care": "Monitor new growth, water according to crop needs, and recheck if symptoms appear.",
+      "source": null
+    }
+  },
+  {
+    "id": "Grape___Black_rot",
+    "plant": "Grape",
+    "condition": "Black rot",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Brown leaf lesions; berries may darken and shrivel.",
+      "care": "Monitor berries and reduce prolonged wetness; seek vineyard-specific guidance.",
+      "source": "https://extension.psu.edu/grape-disease-black-rot"
+    }
+  },
+  {
+    "id": "Grape___Esca_(Black_Measles)",
+    "plant": "Grape",
+    "condition": "Esca (black measles)",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Discolored bands between veins that can dry into dead tissue.",
+      "care": "Ask a vineyard specialist to inspect the wood and shoots for trunk disease.",
+      "source": "https://ipm.ucanr.edu/agriculture/grape/esca-black-measles/"
+    }
+  },
+  {
+    "id": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "plant": "Grape",
+    "condition": "Leaf blight (Isariopsis leaf spot)",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Brown spots may merge into larger brittle patches.",
+      "care": "Inspect fallen infected leaves and consult a vineyard specialist on disease management.",
+      "source": "https://content.ces.ncsu.edu/north-carolina-winegrape-growers-guide/chapter-8-pest-management"
+    }
+  },
+  {
+    "id": "Grape___healthy",
+    "plant": "Grape",
+    "condition": "Healthy",
+    "healthy": true,
+    "guidance": {
+      "symptoms": "The model associates this class with healthy-looking foliage. A photo cannot rule out hidden disease.",
+      "care": "Monitor new growth, water according to crop needs, and recheck if symptoms appear.",
+      "source": null
+    }
+  },
+  {
+    "id": "Orange___Haunglongbing_(Citrus_greening)",
+    "plant": "Orange",
+    "condition": "Huanglongbing (citrus greening)",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Uneven yellow-green mottling; fruit may be small or misshapen.",
+      "care": "Seek confirmation from a local plant health authority. Avoid moving suspect planting material.",
+      "source": "https://www.aphis.usda.gov/plant-pests-diseases/citrus-diseases/citrus-greening-and-asian-citrus-psyllid"
+    }
+  },
+  {
+    "id": "Peach___Bacterial_spot",
+    "plant": "Peach",
+    "condition": "Bacterial spot",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Angular reddish-purple specks; tissue can drop out and leave small holes.",
+      "care": "Choose resistant varieties when available and ask local orchard staff about prevention.",
+      "source": "https://fruitscout.mgcafe.uky.edu/bacterial-leaf-spot-peach"
+    }
+  },
+  {
+    "id": "Peach___healthy",
+    "plant": "Peach",
+    "condition": "Healthy",
+    "healthy": true,
+    "guidance": {
+      "symptoms": "The model associates this class with healthy-looking foliage. A photo cannot rule out hidden disease.",
+      "care": "Monitor new growth, water according to crop needs, and recheck if symptoms appear.",
+      "source": null
+    }
+  },
+  {
+    "id": "Pepper,_bell___Bacterial_spot",
+    "plant": "Bell pepper",
+    "condition": "Bacterial spot",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Small dark spots, sometimes with surrounding yellowing.",
+      "care": "Use clean transplants, reduce splashing water, and avoid handling wet foliage.",
+      "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/bacterial-spot-of-tomato-and-pepper"
+    }
+  },
+  {
+    "id": "Pepper,_bell___healthy",
+    "plant": "Bell pepper",
+    "condition": "Healthy",
+    "healthy": true,
+    "guidance": {
+      "symptoms": "The model associates this class with healthy-looking foliage. A photo cannot rule out hidden disease.",
+      "care": "Monitor new growth, water according to crop needs, and recheck if symptoms appear.",
+      "source": null
+    }
+  },
+  {
+    "id": "Potato___Early_blight",
+    "plant": "Potato",
+    "condition": "Early blight",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Brown lesions with ring patterns, often on older leaves.",
+      "care": "Rotate crops, reduce soil splash, and water at the plant base.",
+      "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+    }
+  },
+  {
+    "id": "Potato___Late_blight",
+    "plant": "Potato",
+    "condition": "Late blight",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Irregular damp-looking patches that turn dark; pale growth may appear in humid conditions.",
+      "care": "Seek prompt local extension advice; avoid spreading suspect plant material.",
+      "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight"
+    }
+  },
+  {
+    "id": "Potato___healthy",
+    "plant": "Potato",
+    "condition": "Healthy",
+    "healthy": true,
+    "guidance": {
+      "symptoms": "The model associates this class with healthy-looking foliage. A photo cannot rule out hidden disease.",
+      "care": "Monitor new growth, water according to crop needs, and recheck if symptoms appear.",
+      "source": null
+    }
+  },
+  {
+    "id": "Raspberry___healthy",
+    "plant": "Raspberry",
+    "condition": "Healthy",
+    "healthy": true,
+    "guidance": {
+      "symptoms": "The model associates this class with healthy-looking foliage. A photo cannot rule out hidden disease.",
+      "care": "Monitor new growth, water according to crop needs, and recheck if symptoms appear.",
+      "source": null
+    }
+  },
+  {
+    "id": "Soybean___healthy",
+    "plant": "Soybean",
+    "condition": "Healthy",
+    "healthy": true,
+    "guidance": {
+      "symptoms": "The model associates this class with healthy-looking foliage. A photo cannot rule out hidden disease.",
+      "care": "Monitor new growth, water according to crop needs, and recheck if symptoms appear.",
+      "source": null
+    }
+  },
+  {
+    "id": "Squash___Powdery_mildew",
+    "plant": "Squash",
+    "condition": "Powdery mildew",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Pale spots that develop into white powdery patches.",
+      "care": "Space plants for airflow and consider resistant varieties.",
+      "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/powdery-mildew-of-cucurbits"
+    }
+  },
+  {
+    "id": "Strawberry___Leaf_scorch",
+    "plant": "Strawberry",
+    "condition": "Leaf scorch",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Dark reddish or purple spotting and browning of leaf tissue.",
+      "care": "Ask local extension staff to confirm the condition and advise on sanitation.",
+      "source": "https://apps.extension.umn.edu/garden/diagnose/plant/fruit/strawberry/leavesspots.html"
+    }
+  },
+  {
+    "id": "Strawberry___healthy",
+    "plant": "Strawberry",
+    "condition": "Healthy",
+    "healthy": true,
+    "guidance": {
+      "symptoms": "The model associates this class with healthy-looking foliage. A photo cannot rule out hidden disease.",
+      "care": "Monitor new growth, water according to crop needs, and recheck if symptoms appear.",
+      "source": null
+    }
+  },
+  {
+    "id": "Tomato___Bacterial_spot",
+    "plant": "Tomato",
+    "condition": "Bacterial spot",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Small dark spots, sometimes with surrounding yellowing.",
+      "care": "Use clean transplants, reduce splashing water, and avoid handling wet foliage.",
+      "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/bacterial-spot-of-tomato-and-pepper"
+    }
+  },
+  {
+    "id": "Tomato___Early_blight",
+    "plant": "Tomato",
+    "condition": "Early blight",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Brown lesions with ring patterns, often on older leaves.",
+      "care": "Rotate crops, reduce soil splash, and water at the plant base.",
+      "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+    }
+  },
+  {
+    "id": "Tomato___Late_blight",
+    "plant": "Tomato",
+    "condition": "Late blight",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Irregular damp-looking patches that turn dark; pale growth may appear in humid conditions.",
+      "care": "Seek prompt local extension advice; avoid spreading suspect plant material.",
+      "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight"
+    }
+  },
+  {
+    "id": "Tomato___Leaf_Mold",
+    "plant": "Tomato",
+    "condition": "Leaf mold",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Yellowish upper-leaf patches with darker fuzzy growth beneath.",
+      "care": "Improve ventilation and reduce greenhouse humidity.",
+      "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/tomato-leaf-mold"
+    }
+  },
+  {
+    "id": "Tomato___Septoria_leaf_spot",
+    "plant": "Tomato",
+    "condition": "Septoria leaf spot",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Numerous small spots with pale centers, often beginning on older foliage.",
+      "care": "Water at soil level, mulch, and improve ventilation.",
+      "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/tomato-leaf-spot-diseases"
+    }
+  },
+  {
+    "id": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "plant": "Tomato",
+    "condition": "Two-spotted spider mite",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Fine pale stippling; webbing may be visible on heavily affected foliage.",
+      "care": "Inspect leaf undersides with a magnifier and seek local pest identification.",
+      "source": "https://apps.extension.umn.edu/garden/diagnose/plant/annualperennial/ageratum/leavesblotchesorspots.html"
+    }
+  },
+  {
+    "id": "Tomato___Target_Spot",
+    "plant": "Tomato",
+    "condition": "Target spot",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Brown leaf lesions may expand and join; similar spots have other causes.",
+      "care": "Reduce long periods of leaf wetness and seek expert confirmation.",
+      "source": "https://ask.ifas.ufl.edu/publication/PP351"
+    }
+  },
+  {
+    "id": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "plant": "Tomato",
+    "condition": "Tomato yellow leaf curl virus",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Look for yellowing and upward curling of young leaves; growth may be stunted.",
+      "care": "Use clean transplants and ask a local adviser about whitefly monitoring and resistant varieties.",
+      "source": "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/"
+    }
+  },
+  {
+    "id": "Tomato___Tomato_mosaic_virus",
+    "plant": "Tomato",
+    "condition": "Tomato mosaic virus",
+    "healthy": false,
+    "guidance": {
+      "symptoms": "Mottled green coloration and irregular leaf shape.",
+      "care": "Use clean planting material and sanitize equipment between plants.",
+      "source": "https://ipm.ucanr.edu/agriculture/tomato/tobacco-mosaic/"
+    }
+  },
+  {
+    "id": "Tomato___healthy",
+    "plant": "Tomato",
+    "condition": "Healthy",
+    "healthy": true,
+    "guidance": {
+      "symptoms": "The model associates this class with healthy-looking foliage. A photo cannot rule out hidden disease.",
+      "care": "Monitor new growth, water according to crop needs, and recheck if symptoms appear.",
+      "source": null
+    }
+  }
+]

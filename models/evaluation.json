@@ -1,0 +1,32 @@
+{
+  "model": "MobileNetV3Small",
+  "model_file": "plantguard.tflite",
+  "selected_checkpoint": "fine_best.keras",
+  "num_classes": 38,
+  "split_counts": {
+    "train": 37990,
+    "val": 8153,
+    "test": 8141
+  },
+  "validation_accuracy": 0.9563350913774071,
+  "test_accuracy": 0.9486549563935635,
+  "test_macro_f1": 0.9397609252085551,
+  "test_weighted_f1": 0.949444880879769,
+  "test_log_loss": 0.15553856371862715,
+  "confidence_threshold": 0.5,
+  "minimum_margin": 0.05,
+  "validation_target_accepted_accuracy_met": true,
+  "validation_selective": {
+    "accepted": 8014,
+    "coverage": 0.9829510609591562,
+    "accepted_accuracy": 0.9648115797354629
+  },
+  "test_selective": {
+    "accepted": 7953,
+    "coverage": 0.9769070138803587,
+    "accepted_accuracy": 0.9607695209354961
+  },
+  "model_bytes": 3850140,
+  "local_ms_per_image_including_decode": 4.519992902960319,
+  "limitations": "PlantVillage benchmark only. Field-photo and non-leaf validation remain necessary."
+}

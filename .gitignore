@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+datasets/
+training/results/
+*.keras
+*.h5
+.DS_Store
+
+.trainvenv/
+PlantGuard_Prepared.zip
+
+PlantGuard_Model_Artifacts*.zip
+SS_PlantGuard_AI_Day_*.zip
+*.log
